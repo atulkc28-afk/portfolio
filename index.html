@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atul KC | Portfolio</title>
+<meta name="description" content="Portfolio of Atul KC, B.Tech CSE (AI & ML) student at REVA University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">atul<span>.kc</span></a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <nav id="nav-links">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+    <button id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <p class="eyebrow">Hello, I’m</p>
+  <h1>Atul KC</h1>
+  <p class="role">B.Tech CSE (AI &amp; ML) Student · Python &amp; Web Developer</p>
+  <p class="lead">I build practical software, from desktop tools to React web apps, and I enjoy turning everyday problems into clean, working solutions.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn" href="assets/Atul_KC_Resume.pdf" download>Download Resume</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at REVA University. I am proficient in Python, C programming, SQL, HTML, CSS, JavaScript, React.js and database management. I bring strong problem-solving and critical-thinking abilities, adaptability, teamwork and time management, along with a willingness to keep learning new technologies.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline">
+    <article class="card">
+      <span class="date">2025 – 2029</span>
+      <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+      <p>REVA University</p>
+    </article>
+    <article class="card">
+      <span class="date">Completed 2024</span>
+      <h3>Senior Secondary School</h3>
+      <p>Kendriya Vidyalaya</p>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="skill"><h3>Python</h3><p>Tkinter, CustomTkinter, Pandas, Matplotlib</p></div>
+    <div class="skill"><h3>C Programming</h3><p>Fundamentals and problem solving</p></div>
+    <div class="skill"><h3>SQL</h3><p>SQLite, database management</p></div>
+    <div class="skill"><h3>HTML &amp; CSS</h3><p>Responsive, user-friendly interfaces</p></div>
+    <div class="skill"><h3>JavaScript</h3><p>Interactive front-end development</p></div>
+    <div class="skill"><h3>React.js</h3><p>Component-based web applications</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <article class="card project">
+      <h3>Habit Tracker</h3>
+      <p>A Python desktop application to monitor daily habits, track completion streaks and analyse progress, with habit management, progress statistics, graphical visualisations and CSV-based data storage.</p>
+      <ul class="tags"><li>Python</li><li>Tkinter</li><li>Pandas</li><li>Matplotlib</li></ul>
+    </article>
+    <article class="card project">
+      <h3>Music Academy Management System</h3>
+      <p>Manages student records, instructor details, batch assignments, attendance and fee payments, with database management and Excel/CSV data handling to simplify administration.</p>
+      <ul class="tags"><li>Python</li><li>CustomTkinter</li><li>SQLite</li></ul>
+    </article>
+    <article class="card project">
+      <h3>Online Auction System</h3>
+      <p>A web application for online bidding and auction management: browse auctions, create listings, view auction details and manage bids through a simple interface.</p>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li></ul>
+    </article>
+  </div>
+  <p class="more"><a href="https://github.com/atulkc28-afk" target="_blank" rel="noopener">See more on GitHub →</a></p>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <div class="card resume">
+    <p>View or download my resume for a quick overview of my education, skills and projects.</p>
+    <div class="cta">
+      <a class="btn primary" href="assets/Atul_KC_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      <a class="btn" href="assets/Atul_KC_Resume.pdf" download>Download PDF</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I’m open to internships, collaborations and learning opportunities. Get in touch!</p>
+  <ul class="contact">
+    <li><strong>Email</strong><a href="mailto:atulkc28@gmail.com">atulkc28@gmail.com</a></li>
+    <li><strong>Phone</strong><a href="tel:+919667520028">+91 96675 20028</a></li>
+    <li><strong>GitHub</strong><a href="https://github.com/atulkc28-afk" target="_blank" rel="noopener">github.com/atulkc28-afk</a></li>
+    <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/atul-kc-51aa78200/" target="_blank" rel="noopener">linkedin.com/in/atul-kc-51aa78200</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Atul KC. Built with HTML, CSS &amp; JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
